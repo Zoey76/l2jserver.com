@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkl2j_website=self.webpackChunkl2j_website||[]).push([[459],{3323:e=>{e.exports=JSON.parse('[{"label":"l2j","permalink":"/l2jserver.com/blog/tags/l-2-j","count":1},{"label":"welcome","permalink":"/l2jserver.com/blog/tags/welcome","count":1},{"label":"community","permalink":"/l2jserver.com/blog/tags/community","count":1}]')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkl2j_website=self.webpackChunkl2j_website||[]).push([[116],{2945:e=>{e.exports=JSON.parse('{"name":"docusaurus-plugin-content-blog","id":"default"}')}}]);

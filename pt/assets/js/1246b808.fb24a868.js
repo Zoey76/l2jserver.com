@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkl2j_website=self.webpackChunkl2j_website||[]).push([[850],{2525:e=>{e.exports=JSON.parse('{"permalink":"/l2jserver.com/pt/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

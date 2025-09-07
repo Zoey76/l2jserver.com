@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://Zoey76.github.io/l2jserver.com/blog</id>
+    <title>L2J Server Blog</title>
+    <updated>2023-01-21T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://Zoey76.github.io/l2jserver.com/blog"/>
+    <subtitle>L2J Server Blog</subtitle>
+    <icon>https://Zoey76.github.io/l2jserver.com/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Welcome to the L2J community!]]></title>
+        <id>https://Zoey76.github.io/l2jserver.com/blog/welcome</id>
+        <link href="https://Zoey76.github.io/l2jserver.com/blog/welcome"/>
+        <updated>2023-01-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We are thrilled to have you join us in our mission to create the ultimate gaming experience.]]></summary>
+        <content type="html"><![CDATA[<p>We are thrilled to have you join us in our mission to create the ultimate gaming experience.
+L2J is a free and open-source server emulator for the popular MMORPG, Lineage II.</p>
+<p>Our dedicated team of developers and community members have worked tirelessly to create a platform that offers
+a seamless and enjoyable gaming experience.</p>
+<p>With L2J, players can expect to enjoy all the features and content of the original game, as well as the ability
+to customize and modify their gaming experience through the use of custom scripts and modifications.
+Additionally, our community is actively working to improve the game and add new features, so players can expect
+to see regular updates and improvements.</p>
+<p>We encourage all of our players to participate in the community and share their ideas and feedback.
+Whether you're a seasoned veteran or new to the game, there's a place for you here.</p>
+<p>Thank you for choosing L2J, and we look forward to meeting you!</p>]]></content>
+        <author>
+            <name>Zoey76</name>
+            <uri>https://github.com/Zoey76</uri>
+        </author>
+        <author>
+            <name>HorridoJoho</name>
+            <uri>https://github.com/HorridoJoho</uri>
+        </author>
+        <author>
+            <name>IvanTotov</name>
+            <uri>https://github.com/ivantotov</uri>
+        </author>
+        <author>
+            <name>maneco2</name>
+            <uri>https://github.com/maneco2</uri>
+        </author>
+        <author>
+            <name>Yeiij</name>
+            <uri>https://github.com/yeiij</uri>
+        </author>
+        <author>
+            <name>Stalitsa</name>
+            <uri>https://github.com/Stalitsa3221</uri>
+        </author>
+        <author>
+            <name>Kita</name>
+            <uri>https://github.com/noe-caratini</uri>
+        </author>
+        <category label="l2j" term="l2j"/>
+        <category label="welcome" term="welcome"/>
+        <category label="community" term="community"/>
+    </entry>
+</feed>

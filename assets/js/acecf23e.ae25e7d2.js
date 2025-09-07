@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkl2j_website=self.webpackChunkl2j_website||[]).push([[903],{1912:e=>{e.exports=JSON.parse('{"blogBasePath":"/l2jserver.com/blog","blogTitle":"Blog"}')}}]);

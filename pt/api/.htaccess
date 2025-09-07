@@ -1,0 +1,6 @@
+RewriteEngine On    # Turn on the rewriting engine
+
+RewriteRule ^download/([a-z]*)$ download.php?type=$1 [NC,L]
+RewriteRule ^download/([a-z]*)/latest$ download.php?type=$1&version=latest [NC,L]
+RewriteRule ^team$ team.php [NC,L]
+RewriteRule ^team/([a-z_]*)$ team.php?type=$1 [NC,L]
